@@ -1,9 +1,9 @@
+import { Logo } from '../components/Logo';
 import { useEffect, useState, type FormEvent, type ReactNode } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { api } from '../api';
 import { useAuth } from '../auth';
 import { Field, Spinner } from '../components/ui';
-import { Icon } from '../components/Icon';
 
 export function AuthCard({ title, subtitle, children, top, wide }: { title: string; subtitle?: ReactNode; children: ReactNode; top?: ReactNode; wide?: boolean }) {
   const auth = useAuth();
@@ -12,7 +12,7 @@ export function AuthCard({ title, subtitle, children, top, wide }: { title: stri
       <div className={`auth-card ${wide ? 'wide' : ''}`}>
         <div className="auth-brand">
           <span className="brand-mark">
-            <Icon name="terminal" size={15} strokeWidth={2.4} />
+            <Logo size={18} />
           </span>
           <span className="mono">{auth.businessName}</span>
         </div>

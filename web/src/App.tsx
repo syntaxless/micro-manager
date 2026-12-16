@@ -1,3 +1,4 @@
+import { Logo } from './components/Logo';
 import { useEffect, useState } from 'react';
 import { NavLink, Navigate, Route, Routes, useLocation, useNavigate } from 'react-router-dom';
 import { useAuth } from './auth';
@@ -72,7 +73,7 @@ function Shell() {
       <aside className="sidebar">
         <div className="brand">
           <span className="brand-mark">
-            <Icon name="terminal" size={15} strokeWidth={2.4} />
+            <Logo size={18} />
           </span>
           <div className="brand-text">
             <strong>{auth.businessName}</strong>
