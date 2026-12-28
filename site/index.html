@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Micro Manager: a simple client portal for freelance creatives</title>
+<meta name="description" content="Micro Manager is a free, self-hosted client portal and task board for freelancers. Take requests, send invoices, and deliver files that unlock when you get paid.">
+<meta name="theme-color" content="#1a1b26">
+<meta property="og:title" content="Micro Manager">
+<meta property="og:description" content="A simple, self-hosted client portal for freelance creatives. Requests, invoices and files in one place.">
+<meta property="og:image" content="img/board.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="themes.css">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem('mm-site-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><img src="favicon.svg" alt="" width="28" height="28"><span>Micro Manager</span></a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#setup">Get started</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn small" href="https://github.com/syntaxless/micro-manager">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero wrap">
+  <p class="eyebrow">Free and open source · Self-hosted</p>
+  <h1>Your clients, your work, your invoices.<br><span class="grad">One calm place.</span></h1>
+  <p class="lead">Micro Manager is a client portal built for freelance creatives. Clients send requests and pick their priorities. You track the work, send invoices, and hand over files the moment you’re paid.</p>
+  <div class="cta">
+    <a class="btn primary" href="#setup">Get started</a>
+    <a class="btn" href="https://github.com/syntaxless/micro-manager">View on GitHub</a>
+  </div>
+  <p class="fine">No subscription. You own your data. Setup takes a few minutes and no coding.</p>
+  <figure class="shot hero-shot"><img src="img/board.png" alt="The Micro Manager board with requests in Backlog, Up next, In progress, In review and Done" width="1440" height="900"></figure>
+</section>
+
+<section class="wrap" id="features">
+  <h2>Everything a small studio needs, nothing it doesn’t</h2>
+  <div class="grid">
+    <article class="card"><span class="dot" style="--c:var(--blue)"></span><h3>A board your clients can use</h3><p>Clients log in, submit requests and drag them into the order they care about. You see every client on one board. They only ever see their own.</p></article>
+    <article class="card"><span class="dot" style="--c:var(--green)"></span><h3>Get paid, then deliver</h3><p>Attach files to an invoice and they stay locked until it’s paid. No more chasing, and no more handing over finals early.</p></article>
+    <article class="card"><span class="dot" style="--c:var(--magenta)"></span><h3>Invoices and retainers</h3><p>Send invoices and set up weekly, monthly or yearly subscriptions through Stripe. Paid by cash or bank transfer? Mark it paid by hand.</p></article>
+    <article class="card"><span class="dot" style="--c:var(--yellow)"></span><h3>Conversations stay with the work</h3><p>Every request has its own comment thread, checklist, due date and attachments, so nothing gets lost in email.</p></article>
+    <article class="card"><span class="dot" style="--c:var(--cyan)"></span><h3>Files, organised</h3><p>Each client gets their own file area. They can upload, search and download everything that’s unlocked.</p></article>
+    <article class="card"><span class="dot" style="--c:var(--orange)"></span><h3>Yours, start to finish</h3><p>It runs on your own server or cloud account. Your clients, your files and your money never pass through anyone else’s platform.</p></article>
+  </div>
+</section>
+
+<section class="wrap split" id="how">
+  <div>
+    <h2>Get paid, then hand over the files</h2>
+    <p>Upload your finished work, attach it to an invoice, and send it. Your client sees the files but can’t download them yet. When the invoice is paid, everything unlocks on its own.</p>
+    <p>Want a retainer instead? An active subscription unlocks every file on the account.</p>
+  </div>
+  <figure class="shot"><img src="img/client-files.png" alt="A client’s file area with files locked until an invoice is paid" loading="lazy" width="1440" height="900"></figure>
+</section>
+
+<section class="wrap split flip">
+  <figure class="shot"><img src="img/invoice.png" alt="An invoice with line items and attached deliverables" loading="lazy" width="1440" height="900"></figure>
+  <div>
+    <h2>Invoices that look after themselves</h2>
+    <p>Add line items, a due date and a note. Micro Manager creates the invoice in Stripe and emails it to your client, who pays on Stripe’s secure page. The status updates in your board automatically.</p>
+    <p>No Stripe account yet? Everything else works, and you can mark invoices paid yourself.</p>
+  </div>
+</section>
+
+<section class="wrap split" id="themes">
+  <div>
+    <h2>Looks like <em>you</em></h2>
+    <p>Pick from 15 hand-picked colour themes, light and dark, including Tokyo Night, Catppuccin, Dracula, Nord and Gruvbox. Everyone chooses their own, and you set the default for your clients.</p>
+    <p class="try">Try it on this page:</p>
+    <div class="swatches" id="swatches" role="group" aria-label="Preview a theme on this page"></div>
+  </div>
+  <figure class="shot"><img src="img/themes.png" alt="The theme picker showing several colour themes" loading="lazy" width="1440" height="900"></figure>
+</section>
+
+<section class="wrap" id="setup">
+  <h2>Get started in three ways</h2>
+  <p class="sub">Pick whichever feels easiest. Each one ends the same way: open the address in your browser and a few setup screens walk you through the rest.</p>
+  <div class="grid three">
+    <article class="card setup">
+      <span class="tag">Easiest</span>
+      <h3>One click in the cloud</h3>
+      <p>Click the button, sign up for a free Render account, then press Deploy. About $7 a month, and your files are kept on a disk.</p>
+      <a class="render" href="https://render.com/deploy?repo=https://github.com/syntaxless/micro-manager"><img src="https://render.com/images/deploy-to-render-button.svg" alt="Deploy to Render" height="40"></a>
+    </article>
+    <article class="card setup">
+      <span class="tag">Your own server</span>
+      <h3>One command</h3>
+      <p>On any small Linux server (about $5 a month), paste this. It installs everything and sets up HTTPS if you have a domain.</p>
+      <pre><code>curl -fsSL https://raw.githubusercontent.com/syntaxless/micro-manager/main/install.sh | bash</code></pre>
+    </article>
+    <article class="card setup">
+      <span class="tag">Just trying it</span>
+      <h3>On your computer</h3>
+      <p>Install <a href="https://www.docker.com/products/docker-desktop/">Docker Desktop</a>, download <a href="https://raw.githubusercontent.com/syntaxless/micro-manager/main/docker-compose.yml">docker-compose.yml</a> into a folder, then run:</p>
+      <pre><code>docker compose up -d</code></pre>
+      <p class="fine">Then open <code>localhost:3000</code>.</p>
+    </article>
+  </div>
+</section>
+
+<section class="wrap faq" id="faq">
+  <h2>Questions</h2>
+  <details><summary>Do I need to be technical?</summary><p>No. There are no config files. After you deploy, a setup wizard asks you to create your account, pick a theme, optionally connect Stripe, and optionally load example data so you can look around.</p></details>
+  <details><summary>What does it cost?</summary><p>Micro Manager is free and open source (MIT licence). You only pay for where it runs, from about $5 to $7 a month, plus Stripe’s normal fees if you take card payments.</p></details>
+  <details><summary>Do I need Stripe?</summary><p>No. Stripe is optional. Without it you can still send invoices and mark them paid when the money arrives by bank transfer or cash.</p></details>
+  <details><summary>Where is my data?</summary><p>On the server or disk you chose, in a single folder you can copy to back up. Nothing is sent to us.</p></details>
+  <details><summary>Can my clients see each other’s work?</summary><p>No. Each client only sees their own requests, invoices and files.</p></details>
+</section>
+
+<section class="wrap final">
+  <h2>Ready to tidy up your client work?</h2>
+  <div class="cta"><a class="btn primary" href="#setup">Get started</a><a class="btn" href="https://github.com/syntaxless/micro-manager">Star on GitHub</a></div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span class="brand"><img src="favicon.svg" alt="" width="22" height="22"><span>Micro Manager</span></span>
+    <span>MIT licensed · <a href="https://github.com/syntaxless/micro-manager">Source on GitHub</a></span>
+  </div>
+</footer>
+<script src="theme.js"></script>
+</body>
+</html>
